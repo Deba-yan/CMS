@@ -1,5 +1,4 @@
-"""Conference Management System - prototype (Flask + SQLite).
-Implements the 11 functional requirements from the SRS (WCA, ESC501)."""
+"""Conference Management System - prototype (Flask + SQLite)."""
 import os, re, sqlite3, uuid
 from datetime import datetime
 from functools import wraps
