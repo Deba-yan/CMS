@@ -27,7 +27,7 @@ Authors can submit papers, reviewers can evaluate them, admins can manage confer
 
 - **Backend:** Flask
 - **Database:** SQLite
-- **Frontend:** Server-rendered templates (Jinja2)
+- **Frontend:** Server-rendered templates 
 - **Auth:** Session-based role authentication
 
 ---
@@ -108,3 +108,5 @@ All accounts use the password: **`demo123`**
 ## License
 
 For educational / prototype use only.
+
+Owner : [Debayan kundu](https://github.com/Deba-yan)
